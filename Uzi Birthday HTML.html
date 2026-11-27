@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Uzi ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a0618;--plum:#2d0b2e;--rose:#ff6fa5;--soft:#ffc2d9;--gold:#e8c987;--ink:#fff4ee;--glow:0 0 22px rgba(255,111,165,.55)}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{background:radial-gradient(ellipse at 50% 0,#4a1450 0,var(--plum) 45%,var(--bg) 100%) fixed;color:var(--ink);font:17px/1.65 "Playfair Display",Georgia,serif;overflow-x:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.script{font-family:"Dancing Script","Segoe Script","Brush Script MT",cursive;font-weight:600}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.fl{position:absolute;bottom:-40px;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.screen{display:none;min-height:100vh;padding:28px 18px 40px;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:1;gap:16px}
+.screen.on{display:flex;animation:in .8s ease}
+@keyframes in{from{opacity:0;transform:scale(.96) translateY(14px)}}
+h1,h2{font-family:"Dancing Script","Noto Sans Egyptian Hieroglyphs","Segoe UI Historic","Noto Sans Symbols 2",cursive;font-weight:700;color:var(--soft);text-shadow:var(--glow);line-height:1.15}
+h1{font-size:clamp(36px,10.5vw,64px)} h2{font-size:clamp(28px,8vw,46px)}
+.sub{color:var(--gold);letter-spacing:.04em}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(232,201,135,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:22px;padding:22px;width:100%;max-width:520px;box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 0 30px rgba(255,111,165,.07)}
+button,.btn{font:600 19px "Playfair Display",serif;color:#fff;background:linear-gradient(135deg,#ff5f9b,#9b3fd0);border:0;border-radius:999px;padding:13px 30px;cursor:pointer;box-shadow:var(--glow);transition:transform .2s,box-shadow .2s;min-height:48px}
+button:hover,.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 0 34px rgba(255,111,165,.85)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input[type=text]{width:100%;font:20px "Playfair Display",serif;color:var(--ink);background:rgba(0,0,0,.3);border:1px solid var(--rose);border-radius:14px;padding:13px 16px;text-align:center}
+input::placeholder{color:#c9a0bd}
+.msg{min-height:1.6em;color:var(--gold)} .err{color:#ff9db8}
+.pulse{animation:pulse 2.4s ease-in-out infinite} @keyframes pulse{50%{transform:scale(1.07)}}
+.big{font-size:84px;filter:drop-shadow(0 0 18px var(--rose))}
+.letter{text-align:left;max-width:600px}
+.letter p{margin:0 0 1.2em;font-family:"Noto Sans Math","Cambria Math","STIX Two Math","Noto Sans Symbols 2","Noto Sans Egyptian Hieroglyphs","Segoe UI Historic","Segoe UI Symbol","Apple Symbols",system-ui,sans-serif;font-weight:400;font-size:21px;line-height:1.75;overflow-wrap:anywhere;word-break:break-word}
+.grid{display:grid;gap:14px;width:100%;max-width:900px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{text-align:left;padding:20px;border-radius:20px;border:1px solid rgba(255,111,165,.5);background:rgba(255,255,255,.06);box-shadow:var(--glow);animation:in .9s both}
+.card b{display:block;color:var(--soft);font-size:22px;margin-bottom:4px}
+.card i{font-style:normal;font-size:30px}
+/* cake */
+.cake{position:relative;width:230px;height:200px;margin:30px auto 0}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px;background:linear-gradient(#ffd0e1,#ff8fb8)}
+.t1{width:230px;height:70px;bottom:0;background:linear-gradient(#ff8fb8,#c24b86)} .t2{width:170px;height:56px;bottom:70px} .t3{width:110px;height:46px;bottom:126px;background:linear-gradient(#fff,#ffd0e1)}
+.cake.cut .t1,.cake.cut .t2,.cake.cut .t3{clip-path:polygon(0 0,52% 0,52% 100%,0 100%);transform:translateX(-62%)}
+.cake.cut::after{content:"🍰";position:absolute;right:-6px;bottom:0;font-size:60px;animation:in .6s}
+.candles{position:absolute;bottom:172px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.c{width:10px;height:38px;background:var(--gold);border-radius:3px;position:relative}
+.c::before{content:"";position:absolute;top:-20px;left:-3px;width:16px;height:22px;background:radial-gradient(#fff6c8,#ffb347 60%,transparent 72%);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fl .3s infinite alternate;filter:drop-shadow(0 0 8px #ffb347)}
+@keyframes fl{to{transform:scale(1.15,.9) rotate(4deg)}}
+.out .c::before{display:none}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+/* player */
+.viz{display:flex;gap:4px;height:46px;align-items:flex-end;justify-content:center;margin:10px 0}
+.viz span{width:7px;height:8px;background:linear-gradient(var(--rose),#9b3fd0);border-radius:4px}
+.playing .viz span{animation:bar .8s ease-in-out infinite alternate}
+@keyframes bar{to{height:44px}}
+.viz span:nth-child(3n){animation-delay:.2s!important}.viz span:nth-child(3n+1){animation-delay:.45s!important}
+#yt{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+input[type=range]{width:160px;accent-color:var(--rose)}
+.file{display:inline-block;margin-top:10px;font-size:16px;padding:9px 20px}
+/* gift */
+.gift{font-size:110px;cursor:pointer;background:none;box-shadow:none;padding:0;filter:drop-shadow(0 0 22px var(--rose));animation:wob 1.6s infinite}
+@keyframes wob{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.gift.open{animation:none;transform:scale(1.3)}
+#reveal{display:none} #reveal.on{display:block;animation:in 1s}
+.sign{font-family:"Dancing Script",cursive;font-weight:700;font-size:clamp(28px,7.5vw,42px);color:var(--gold);text-shadow:0 0 18px rgba(232,201,135,.6);margin-top:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="fx"></div>
+
+<!-- 1 -->
+<section class="screen on" id="s1">
+ <div class="big pulse">🎂</div>
+ <p class="sub">Something special is waiting…</p>
+ <h1>A Surprise Is Here</h1>
+ <p>Tap below to begin.</p>
+ <button data-go="s2">Start ✨</button>
+</section>
+
+<!-- 2 -->
+<section class="screen" id="s2">
+ <div class="big">💌</div>
+ <h2>TOP SECRET BIRTHDAY MISSION</h2>
+ <div class="glass">
+  <p style="font-size:24px">Who is this VIP?</p>
+  <p class="sub">Hint: today is all about him.</p><br>
+  <input id="vip" type="text" placeholder="Type the name…" autocomplete="off" aria-label="VIP name">
+  <p class="msg" id="vipMsg" aria-live="polite"></p>
+  <button id="unlock">Unlock 🔓</button>
+ </div>
+</section>
+
+<!-- 3 -->
+<section class="screen" id="s3">
+ <h2>COMPLIMENT CHECKPOINT!</h2>
+ <div class="glass">
+  <p class="script" style="font-size:32px;color:var(--soft)">A few sweet words for me ❤️</p><br>
+  <input id="sweet" type="text" placeholder="Write something sweet..." autocomplete="off" aria-label="Sweet words">
+  <p class="msg" id="sweetMsg" aria-live="polite">Only lovely words are allowed here! ❤️</p>
+  <button id="sweetBtn">Send 💖</button>
+ </div>
+</section>
+
+<!-- 4 -->
+<section class="screen" id="s4">
+ <h2>𓆩♡𓆪 HAPPY BIRTHDAY UZI ❤️🎂</h2>
+ <div class="glass letter">
+<p>𓆩♡𓆪 𝑯𝒂𝒑𝒑𝒚 𝑩𝒊𝒓𝒕𝒉𝒅𝒂𝒚 𝑼𝒛𝒊 ❤️🎂</p>
+<p>𝑨𝒍𝒉𝒂𝒎𝒅𝒖𝒍𝒊𝒍𝒍𝒂𝒉 𝒇𝒐𝒓 𝒂𝒏𝒐𝒕𝒉𝒆𝒓 𝒚𝒆𝒂𝒓 𝒐𝒇 𝒚𝒐𝒖𝒓 𝒍𝒊𝒇𝒆 𝑴𝒂𝒚 𝑨𝒍𝒍𝒂𝒉 𝒃𝒍𝒆𝒔𝒔 𝒚𝒐𝒖 𝒘𝒊𝒕𝒉 𝒈𝒐𝒐𝒅 𝒉𝒆𝒂𝒍𝒕𝒉, 𝒆𝒏𝒅𝒍𝒆𝒔𝒔 𝒉𝒂𝒑𝒑𝒊𝒏𝒆𝒔𝒔, 𝒑𝒆𝒂𝒄𝒆, 𝒔𝒖𝒄𝒄𝒆𝒔𝒔, 𝒂𝒏𝒅 𝒄𝒐𝒖𝒏𝒕𝒍𝒆𝒔𝒔 𝒃𝒂𝒓𝒂𝒌𝒂𝒉 🤍✨</p>
+<p>𝑴𝒂𝒚 𝑨𝒍𝒍𝒂𝒉 𝒑𝒓𝒐𝒕𝒆𝒄𝒕 𝒚𝒐𝒖 𝒇𝒓𝒐𝒎 𝒆𝒗𝒆𝒓𝒚 𝒉𝒂𝒓𝒎, 𝒔𝒂𝒅𝒏𝒆𝒔𝒔, 𝒂𝒏𝒅 𝒅𝒊𝒇𝒇𝒊𝒄𝒖𝒍𝒕𝒚 𝑴𝒂𝒚 𝑯𝒆 𝒈𝒖𝒊𝒅𝒆 𝒚𝒐𝒖 𝒕𝒐𝒘𝒂𝒓𝒅𝒔 𝒘𝒉𝒂𝒕𝒆𝒗𝒆𝒓 𝒊𝒔 𝒃𝒆𝒔𝒕 𝒇𝒐𝒓 𝒚𝒐𝒖 𝒂𝒏𝒅 𝒌𝒆𝒆𝒑 𝒚𝒐𝒖 𝒖𝒏𝒅𝒆𝒓 𝑯𝒊𝒔 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏 🤲🏻</p>
+<p>𝑴𝒂𝒚 𝒚𝒐𝒖𝒓 𝒉𝒂𝒓𝒅 𝒘𝒐𝒓𝒌 𝒃𝒓𝒊𝒏𝒈 𝒚𝒐𝒖 𝒈𝒓𝒆𝒂𝒕 𝒔𝒖𝒄𝒄𝒆𝒔𝒔, 𝒎𝒂𝒚 𝒚𝒐𝒖𝒓 𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆 𝒊𝒏𝒄𝒓𝒆𝒂𝒔𝒆, 𝒂𝒏𝒅 𝒎𝒂𝒚 𝑨𝒍𝒍𝒂𝒉 𝒐𝒑𝒆𝒏 𝒅𝒐𝒐𝒓𝒔 𝒐𝒇 𝒉𝒂𝒍𝒂𝒍 𝒐𝒑𝒑𝒐𝒓𝒕𝒖𝒏𝒊𝒕𝒊𝒆𝒔 𝒇𝒐𝒓 𝒚𝒐𝒖 𝑴𝒂𝒚 𝒆𝒗𝒆𝒓𝒚 𝒅𝒖𝒂 𝒚𝒐𝒖 𝒎𝒂𝒌𝒆 𝒃𝒆 𝒂𝒏𝒔𝒘𝒆𝒓𝒆𝒅 𝒊𝒏 𝒕𝒉𝒆 𝒎𝒐𝒔𝒕 𝒃𝒆𝒂𝒖𝒕𝒊𝒇𝒖𝒍 𝒘𝒂𝒚 𝑨𝒎𝒆𝒆𝒏 𝒔𝒖𝒎𝒎𝒂 𝑨𝒎𝒆𝒆𝒏 🤍🌙</p>
+<p>𝑴𝒂𝒚 𝒕𝒉𝒊𝒔 𝒏𝒆𝒘 𝒚𝒆𝒂𝒓 𝒐𝒇 𝒚𝒐𝒖𝒓 𝒍𝒊𝒇𝒆 𝒃𝒓𝒊𝒏𝒈 𝒏𝒆𝒘 𝒉𝒐𝒑𝒆, 𝒏𝒆𝒘 𝒐𝒑𝒑𝒐𝒓𝒕𝒖𝒏𝒊𝒕𝒊𝒆𝒔, 𝒂𝒏𝒅 𝒎𝒂𝒏𝒚 𝒓𝒆𝒂𝒔𝒐𝒏𝒔 𝒕𝒐 𝒔𝒎𝒊𝒍𝒆 𝑴𝒂𝒚 𝒚𝒐𝒖 𝒂𝒍𝒘𝒂𝒚𝒔 𝒇𝒊𝒏𝒅 𝒑𝒆𝒂𝒄𝒆 𝒊𝒏 𝒚𝒐𝒖𝒓 𝒉𝒆𝒂𝒓𝒕, 𝒔𝒕𝒓𝒆𝒏𝒈𝒕𝒉 𝒊𝒏 𝒚𝒐𝒖𝒓 𝒅𝒊𝒇𝒇𝒊𝒄𝒖𝒍𝒕 𝒅𝒂𝒚𝒔, 𝒂𝒏𝒅 𝒃𝒍𝒆𝒔𝒔𝒊𝒏𝒈𝒔 𝒊𝒏 𝒆𝒗𝒆𝒓𝒚 𝒔𝒕𝒆𝒑 🥹🤍</p>
+<p>𓆩♡𓆪 𝑴𝒂𝒚 𝑨𝒍𝒍𝒂𝒉 𝒈𝒓𝒂𝒏𝒕 𝒚𝒐𝒖 𝒕𝒉𝒆 𝒃𝒆𝒔𝒕 𝒐𝒇 𝒕𝒉𝒊𝒔 𝒘𝒐𝒓𝒍𝒅 𝒂𝒏𝒅 𝒕𝒉𝒆 𝑯𝒆𝒓𝒆𝒂𝒇𝒕𝒆𝒓, 𝒇𝒊𝒍𝒍 𝒚𝒐𝒖𝒓 𝒍𝒊𝒇𝒆 𝒘𝒊𝒕𝒉 𝒌𝒉𝒂𝒊𝒓, 𝒓𝒆𝒉𝒎𝒂𝒕, 𝒂𝒏𝒅 𝒃𝒂𝒓𝒂𝒌𝒂𝒉, 𝒂𝒏𝒅 𝒎𝒂𝒌𝒆 𝒚𝒐𝒖 𝒔𝒖𝒄𝒄𝒆𝒔𝒔𝒇𝒖𝒍 𝒃𝒆𝒚𝒐𝒏𝒅 𝒚𝒐𝒖𝒓 𝒆𝒙𝒑𝒆𝒄𝒕𝒂𝒕𝒊𝒐𝒏𝒔. 𝑨𝒎𝒆𝒆𝒏 𝒔𝒖𝒎𝒎𝒂 𝑨𝒎𝒆𝒆𝒏 🤲🏻🤍</p>
+<p>𓆩♡𓆪 𝑯𝒂𝒑𝒑𝒚 𝑩𝒊𝒓𝒕𝒉𝒅𝒂𝒚 𝒐𝒏𝒄𝒆 𝒂𝒈𝒂𝒊𝒏 𝑼𝒛𝒊 🎂🤍</p>
+ </div>
+ <button data-go="s5">Next 💫</button>
+</section>
+
+<!-- 5 -->
+<section class="screen" id="s5">
+ <h2>✨ A Few Things Worth Appreciating ✨</h2>
+ <div class="grid">
+  <div class="card"><i>🌷</i><b>Good Qualities</b>Your patience, positive attitude, and the way you carry yourself are worth appreciating.</div>
+  <div class="card"><i>📚</i><b>Knowledge &amp; Intelligence</b>May you always keep learning, growing, and gaining useful knowledge.</div>
+  <div class="card"><i>🌟</i><b>Hard Work &amp; Success</b>May your hard work pay off and bring you closer to your dreams.</div>
+  <div class="card"><i>💎</i><b>Good Character</b>Your kindness, honesty, and respectful nature are qualities to value.</div>
+  <div class="card"><i>🤲🏻</i><b>Special Prayers</b>May Allah bless you with happiness, peace, good health, success and countless blessings.</div>
+  <div class="card"><i>🌱</i><b>Respect &amp; Growth</b>May you continue to grow into an even better version of yourself, with respect, wisdom and dignity.</div>
+ </div>
+ <p class="script" style="font-size:28px;color:var(--gold)">Sending you sincere prayers and best wishes.</p>
+ <button data-go="s6">Next 🎂</button>
+</section>
+
+<!-- 6 -->
+<section class="screen" id="s6">
+ <h2>CAKE CEREMONY BEGINS!</h2>
+ <div class="cake" id="cake"><div class="candles"><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div></div><div class="tier t3"></div><div class="tier t2"></div><div class="tier t1"></div></div>
+ <p class="msg" id="cakeMsg">Make a wish, then blow out the candles.</p>
+ <div class="btns"><button id="blow">Blow Out Candles 🕯️</button><button id="cut" disabled>Cut the Cake 🔪</button></div>
+ <button data-go="s7" id="cakeNext" style="display:none">Next 🎶</button>
+</section>
+
+<!-- 7 -->
+<section class="screen" id="s7">
+ <h2>A Song For You 🎶</h2>
+ <div class="glass" id="player">
+  <p class="script" id="title" style="font-size:28px;color:var(--soft)">Your song</p>
+  <div class="viz"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="btns"><button id="play">▶ Play</button><button id="pause">❚❚ Pause</button></div><br>
+  <label>🔈 <input type="range" id="vol" min="0" max="100" value="80" aria-label="Volume"></label>
+  <p class="msg" id="musicMsg" aria-live="polite"></p>
+  <label class="btn file">🎵 Use a file from my device<input type="file" id="upload" accept="audio/*" hidden></label>
+  <div id="yt"></div><audio id="aud" preload="none"></audio>
+ </div>
+ <button data-go="s8">Next 🎁</button>
+</section>
+
+<!-- 8 -->
+<section class="screen" id="s8">
+ <h2>FINAL GIFT DECISION!</h2>
+ <p class="sub" id="giftHint">Tap the gift to open it.</p>
+ <button class="gift" id="gift" aria-label="Open gift">🎁</button>
+ <div class="glass" id="reveal">
+  <p class="script" style="font-size:32px;color:var(--soft)">Your gift is this whole surprise ✨</p>
+  <p>Every dua in it is from the heart, Uzi. May this year surprise you with joy, and may Allah keep you smiling. 🤍</p>
+ </div>
+ <button data-go="s9" id="giftNext" style="display:none">Finish 💖</button>
+</section>
+
+<!-- 9 -->
+<section class="screen" id="s9">
+ <h1>Happy Birthday, Uzi! ❤️</h1>
+ <div class="glass">
+  <p>May Allah fill your year with health, peace, success and barakah, protect you from every harm, and answer every dua you make. Ameen. 🤲🏻🤍</p>
+ </div>
+ <div class="btns"><button id="again">Replay 🔁</button><button id="party">More Confetti 🎉</button></div>
+ <div class="sign">Made with love by Aiman for Uzi ❤️</div>
+</section>
+
+<script>
+/* ============ EDIT THIS ONE LINE TO CHANGE THE SONG ============ */
+const MUSIC_LINK = "https://youtu.be/tvcaYU7uofY?si=E8rtPoO_ELBRew8P";
+/* ================================================================ */
+
+const $=id=>document.getElementById(id);
+const show=id=>{document.querySelectorAll(".screen").forEach(s=>s.classList.remove("on"));$(id).classList.add("on");scrollTo(0,0);burst(10)};
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(b.dataset.go));
+
+/* floating hearts & petals */
+const ICONS=["❤️","💖","🌸","✨","🌹","💜"];
+function float(n=1){const fx=$("fx");for(let i=0;i<n;i++){const e=document.createElement("span");e.className="fl";e.textContent=ICONS[Math.random()*ICONS.length|0];e.style.left=Math.random()*100+"%";e.style.fontSize=12+Math.random()*22+"px";e.style.animationDuration=6+Math.random()*7+"s";fx.appendChild(e);setTimeout(()=>e.remove(),14000)}}
+function burst(n=30){float(n)}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>float(1),900);
+function confetti(n=70){const fx=$("fx"),cols=["#ff6fa5","#e8c987","#b46bff","#fff4ee"];for(let i=0;i<n;i++){const e=document.createElement("i");e.style.cssText=`position:absolute;top:-10px;left:${Math.random()*100}%;width:8px;height:12px;background:${cols[i%4]};opacity:.9;transition:transform ${2+Math.random()*2}s ease-in,opacity 3s`;fx.appendChild(e);requestAnimationFrame(()=>{e.style.transform=`translate(${(Math.random()-.5)*200}px,${innerHeight+40}px) rotate(${Math.random()*720}deg)`;e.style.opacity=0});setTimeout(()=>e.remove(),4500)}burst(14)}
+
+/* 2 mission */
+function checkVip(){if($("vip").value.trim().toLowerCase()==="uzi"){$("vipMsg").className="msg";$("vipMsg").textContent="Access granted ❤️";confetti(40);setTimeout(()=>show("s3"),900)}else{$("vipMsg").className="msg err";$("vipMsg").textContent="Not quite. Try again 💭"}}
+$("unlock").onclick=checkVip;$("vip").onkeydown=e=>e.key==="Enter"&&checkVip();
+
+/* 3 compliments */
+const BAD=/\b(hate|ugly|stupid|idiot|dumb|bad|worst|annoying|useless|fat|shut up|kill|die)\b/i;
+function sendSweet(){const v=$("sweet").value.trim(),m=$("sweetMsg");
+ if(!v){m.className="msg err";m.textContent="Only lovely words are allowed here! ❤️";return}
+ if(BAD.test(v)){m.className="msg err";m.textContent="Only lovely words are allowed here! ❤️";return}
+ m.className="msg";m.textContent="That made my heart smile 💖";confetti(60);setTimeout(()=>show("s4"),1600)}
+$("sweetBtn").onclick=sendSweet;$("sweet").onkeydown=e=>e.key==="Enter"&&sendSweet();
+
+/* 6 cake */
+$("blow").onclick=()=>{$("cake").classList.add("out");$("blow").disabled=true;$("cut").disabled=false;$("cakeMsg").textContent="Wish made! Now cut the cake 🎂";confetti(80)};
+$("cut").onclick=()=>{$("cake").classList.add("cut");$("cut").disabled=true;$("cakeMsg").textContent="Happy Birthday, Uzi! 🎉";confetti(90);$("cakeNext").style.display="inline-block"};
+
+/* 7 music */
+const aud=$("aud");let ytp=null,ytReady=false,mode="none",ytId=null,pendingPlay=false;
+const setMsg=(t,e)=>{$("musicMsg").textContent=t;$("musicMsg").className="msg"+(e?" err":"")};
+const playing=on=>$("player").classList.toggle("playing",on);
+function parseLink(u){u=(u||"").trim();if(!u)return null;
+ let m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|music\.youtube\.com\/watch\?(?:.*&)?v=)([\w-]{11})/);
+ if(m)return{type:"yt",id:m[1]};
+ if(/^https?:\/\/.+\.(mp3|m4a|aac|wav|ogg|oga|opus|flac|webm)(\?.*)?$/i.test(u))return{type:"audio",url:u};
+ return null}
+function loadYT(){const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+ytId+"?enablejsapi=1&playsinline=1&controls=0&rel=0";f.allow="autoplay";f.title="Music";$("yt").appendChild(f);const cmd=(fn,a)=>f.contentWindow.postMessage(JSON.stringify({event:"command",func:fn,args:a||[]}),"*");ytp={playVideo:()=>{cmd("playVideo");playing(true)},pauseVideo:()=>{cmd("pauseVideo");playing(false)},setVolume:v=>cmd("setVolume",[v])};f.onload=()=>{ytReady=true;ytp.setVolume(+$("vol").value);if(pendingPlay)ytp.playVideo()}}
+function setup(){const p=parseLink(MUSIC_LINK);
+ if(!p){mode="none";$("title").textContent="No song yet";setMsg(MUSIC_LINK?"This music link is not supported. Use a YouTube link or a direct .mp3 link.":"No music link set yet.",1);return}
+ if(p.type==="yt"){mode="yt";ytId=p.id;$("title").textContent="Loading title…";
+  $("title").textContent="Your song";
+  loadYT()}
+ else{mode="audio";aud.src=p.url;$("title").textContent=decodeURIComponent(p.url.split("/").pop().split("?")[0])||"Your song"}}
+$("play").onclick=()=>{
+ if(mode==="yt"){pendingPlay=true;if(ytReady)ytp.playVideo();else setMsg("Player is still loading… tap Play again in a moment.")}
+ else if(mode==="audio")aud.play().then(()=>playing(true)).catch(()=>setMsg("This audio link cannot be played. Check the link or upload a file.",1));
+ else setMsg("No playable music yet.",1)};
+$("pause").onclick=()=>{pendingPlay=false;if(mode==="yt"&&ytReady)ytp.pauseVideo();else{aud.pause();playing(false)}};
+$("vol").oninput=e=>{const v=+e.target.value;aud.volume=v/100;if(ytReady)ytp.setVolume(v)};
+aud.onended=()=>playing(false);aud.onerror=()=>{if(aud.src)setMsg("This audio link cannot be played. Check the link or upload a file.",1)};
+$("upload").onchange=e=>{const f=e.target.files[0];if(!f)return;if(ytReady)ytp.pauseVideo();mode="audio";aud.src=URL.createObjectURL(f);aud.volume=$("vol").value/100;$("title").textContent=f.name.replace(/\.[^.]+$/,"");setMsg("File loaded. Press Play.");playing(false)};
+setup();
+
+/* 8 gift */
+$("gift").onclick=()=>{$("gift").classList.add("open");$("gift").textContent="💖";$("giftHint").style.display="none";$("reveal").classList.add("on");confetti(110);$("giftNext").style.display="inline-block"};
+
+/* 9 */
+$("again").onclick=()=>{location.reload()};
+$("party").onclick=()=>confetti(120);
+</script>
+</body></html>
